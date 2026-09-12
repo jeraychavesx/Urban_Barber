@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="UrbanBarber — barbería urbana, cortes precisos y estilo con carácter.">
+  <title>UrbanBarber — Streetwear cut</title>
+  <link rel="icon" type="image/png" href="images/urbanbarber-mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/streetwear.css">
+</head>
+<body class="streetwear-page">
+  <header class="site-header" id="siteHeader">
+    <nav class="nav-wrap" aria-label="Navegación principal">
+      <div class="nav-side nav-side--left"><a class="nav-link" href="#about">Nosotros</a><a class="nav-link" href="#barbers">Barberos</a><a class="nav-link" href="#services">Servicios</a></div>
+      <a class="brand-lockup" href="#home" aria-label="UrbanBarber, volver al inicio"><span class="brand-mark"><img src="images/urbanbarber-mark.png" alt=""><span class="brand-mark__scissor">✂</span></span><span class="brand-wordmark">Urban<span>Barber</span></span></a>
+      <div class="nav-side nav-side--right"><a class="nav-link" href="#gallery">Galería</a><button class="nav-link nav-link--login" id="loginTrigger" type="button" aria-haspopup="dialog" aria-controls="loginModal">Iniciar sesión <span>↗</span></button><a class="nav-link nav-link--action" href="#booking">Reservar <span>↗</span></a></div>
+      <button class="menu-trigger" id="menuTrigger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileNavigation">☰</button>
+    </nav>
+    <div class="mobile-navigation" id="mobileNavigation"><a href="#about">Nosotros</a><a href="#barbers">Barberos</a><a href="#services">Servicios</a><a href="#gallery">Galería</a><a href="#reviews">Reseñas</a><button class="mobile-navigation__login" id="mobileLoginTrigger" type="button" aria-haspopup="dialog" aria-controls="loginModal">Iniciar sesión <span>↗</span></button><a class="mobile-navigation__cta" href="#booking">Agendar cita <span>↗</span></a></div>
+  </header>
+
+  <main>
+    <section id="home" class="hero-section">
+      <div class="hero-media" aria-hidden="true"></div><div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content page-container"><p class="eyebrow"><span class="eyebrow-line"></span>Barbería urbana · [Ciudad / Barrio]</p><p class="hero-kicker">The craft of the cut</p><h1>Tu estilo.<br><em>Nuestro arte.</em></h1><p class="hero-description">Cortes precisos, barba con carácter y una experiencia pensada para salir de la silla con otra actitud.</p><div class="hero-actions"><a class="button button--accent" href="#booking">Agendar cita <span>↗</span></a><a class="button button--ghost" href="#services">Explorar servicios <span>↓</span></a></div></div>
+      <div class="hero-footer page-container"><span><i class="scroll-dot"></i> Desplázate para descubrir</span><span>⌖ [Dirección del local]</span></div>
+    </section>
+
+    <section id="about" class="intro-section section-pad"><div class="page-container intro-grid"><div class="intro-copy"><p class="eyebrow eyebrow--dark">01 / La barbería</p><h2>Una silla.<br><span>Una identidad.</span></h2><p class="lead-copy">No se trata solo de cortar. Se trata de encontrar la forma que encaja contigo y de hacerla con precisión.</p><p class="body-copy">UrbanBarber nace para quienes entienden el grooming como parte de su lenguaje personal. Un espacio cercano, urbano y obsesionado con los detalles.</p><a class="text-link" href="#booking">Conoce nuestra forma de trabajar <span>↗</span></a></div><div class="intro-visual"><div class="image-frame image-frame--team"><img src="https://images.unsplash.com/photo-1521119989659-a83eee488004?auto=format&fit=crop&w=1200&q=85" alt="Equipo provisional de UrbanBarber"></div><div class="image-caption"><span>Est. 2026</span><span>Crafted in [Ciudad]</span></div><div class="stamp"><span>Urban</span><strong>UB</strong><span>Barber</span></div></div></div></section>
+
+    <section id="barbers" class="barbers-section section-pad"><div class="page-container"><div class="section-heading section-heading--split barbers-heading"><div><p class="eyebrow eyebrow--dark">02 / El equipo</p><h2>Detrás de<br><span>la silla.</span></h2></div><p class="heading-note heading-note--dark">Conoce a las personas que convierten cada visita en un corte con intención. La información de cada perfil queda lista para que la completes.</p></div><div class="barbers-grid" id="barbersGrid"></div></div></section>
+
+    <section id="services" class="services-section section-pad section-dark"><div class="page-container"><div class="section-heading section-heading--split"><div><p class="eyebrow">03 / El catálogo</p><h2>Servicios<br><span>con carácter.</span></h2></div><p class="heading-note">Cada servicio es un ritual breve y preciso. Elige tu base, cuida el detalle y deja que el acabado hable.</p></div><div class="services-grid" id="servicesGrid"></div></div></section>
+
+    <section id="gallery" class="gallery-section section-pad"><div class="page-container"><div class="section-heading section-heading--gallery"><div><p class="eyebrow eyebrow--dark">04 / El resultado</p><h2>Galería de<br><span>estilos.</span></h2></div><div class="gallery-filters" id="galleryFilters" role="group" aria-label="Filtrar galería"></div></div><div class="gallery-grid" id="galleryGrid"></div></div></section>
+
+    <section id="reviews" class="reviews-section section-dark section-pad"><div class="page-container"><div class="section-heading section-heading--split reviews-heading"><div><p class="eyebrow">05 / La experiencia</p><h2>Tu opinión<br><span>tiene peso.</span></h2></div><div class="review-summary"><strong id="averageRating">—</strong><div><div class="review-stars" id="summaryStars" aria-label="Sin calificaciones"></div><span id="reviewCount">Aún no hay reseñas</span></div></div></div><div class="reviews-layout"><form class="review-form" id="reviewForm"><div class="form-header"><span>Comparte tu experiencia</span><small>04.1</small></div><label>Tu nombre<input id="reviewName" type="text" maxlength="70" placeholder="[Escribe tu nombre]" required></label><label>Barbero que te atendió<select id="reviewBarber" required><option value="">Selecciona una opción</option><option value="[Nombre del barbero]">[Nombre del barbero]</option><option value="[Segundo barbero]">[Segundo barbero]</option><option value="Equipo UrbanBarber">Equipo UrbanBarber</option></select></label><div class="form-rating"><span>Tu calificación</span><div class="review-stars review-stars--interactive" id="ratingPicker" role="group" aria-label="Seleccionar calificación"></div></div><label>Tu comentario<textarea id="reviewComment" maxlength="500" rows="4" placeholder="Cuéntanos cómo fue tu visita..." required></textarea><button class="button button--accent button--full" type="submit">Publicar reseña <span>↗</span></button><p class="form-note">Las reseñas se guardan localmente durante esta fase frontend.</p></form><div class="review-list" id="reviewList" aria-live="polite"></div></div></div></section>
+
+    <section id="booking" class="booking-section section-pad"><div class="page-container booking-panel"><div class="booking-intro"><p class="eyebrow eyebrow--dark">06 / Tu próxima visita</p><h2>Reserva tu<br><span>momento.</span></h2><p>Selecciona una opción para preparar tu cita. La disponibilidad real se conectará en la fase backend.</p></div><form class="booking-form" id="bookingForm"><label>Servicio<select id="bookingService" required></select></label><label>Barbero preferido<select id="bookingBarber"><option value="any">Cualquier barbero disponible</option><option value="barber-01">[Nombre del barbero]</option><option value="barber-02">[Segundo barbero]</option></select></label><label>Fecha<input id="bookingDate" type="date" required></label><label>Horario<select id="bookingTime" required><option value="">Selecciona una hora</option><option value="09:00">09:00 — [disponibilidad futura]</option><option value="12:00">12:00 — [disponibilidad futura]</option><option value="16:00">16:00 — [disponibilidad futura]</option></select></label><button class="button button--dark button--full" type="submit">Continuar reserva <span>→</span></button><small class="booking-disclaimer">◷ Horarios definitivos por confirmar</small></form></div></section>
+
+  </main>
+
+  <div class="login-modal" id="loginModal" aria-hidden="true" hidden>
+    <div class="login-modal__backdrop" data-login-close></div>
+    <section class="login-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+      <button class="login-modal__close" id="loginClose" type="button" aria-label="Cerrar inicio de sesión">×</button>
+      <p class="eyebrow eyebrow--dark">Acceso UrbanBarber</p>
+      <h2 id="loginTitle">Vuelve a tu<br><span>momento.</span></h2>
+      <p class="login-modal__intro">Guarda tus reservas, consulta tus citas y comparte tu experiencia desde un solo lugar.</p>
+      <form class="login-form" id="loginForm">
+        <label>Correo electrónico<input id="loginEmail" type="email" autocomplete="email" placeholder="tu@correo.com" required></label>
+        <label>Contraseña<input id="loginPassword" type="password" autocomplete="current-password" placeholder="Tu contraseña" required></label>
+        <button class="button button--dark button--full" type="submit">Iniciar sesión <span>→</span></button>
+      </form>
+      <div class="login-divider"><span>o continúa con</span></div>
+      <button class="button button--google button--full" id="googleLoginButton" type="button"><span class="google-mark" aria-hidden="true">G</span> Continuar con Google</button>
+      <p class="login-modal__note">El acceso seguro y la conexión con Google se activarán al conectar el backend.</p>
+    </section>
+  </div>
+
+   <footer class="site-footer"><div class="page-container footer-grid"><div class="footer-brand"><a class="brand-lockup brand-lockup--footer" href="#home"><span class="brand-mark"><img src="images/urbanbarber-mark.png" alt=""><span class="brand-mark__scissor">✂</span></span><span class="brand-wordmark">Urban<span>Barber</span></span></a><p>Precisión, estilo y carácter<br>desde la primera silla.</p></div><div class="footer-column"><span class="footer-label">Encuéntranos</span><address><span>⌖ [Dirección del local]</span><span>☎ [Teléfono oficial]</span><span>✉ [Correo oficial]</span></address></div><div class="footer-column"><span class="footer-label">Horarios</span><div class="footer-schedule"><span><b>Lunes — Viernes</b>[Horario]</span><span><b>Sábados</b>[Horario]</span><span><b>Domingos</b>[Por confirmar]</span></div></div><div class="footer-column"><span class="footer-label">Sigue el corte</span><a class="social-link" href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram <span>↗</span></a><a class="social-link" href="#booking">WhatsApp <span>↗</span></a></div></div><div class="page-container footer-bottom"><span>© 2026 UrbanBarber</span><span>Diseñado para el oficio.</span><a href="#home">Volver arriba ↑</a></div></footer>
+  <script src="js/reviews.js"></script>
+</body>
+</html>
