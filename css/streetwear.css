@@ -187,9 +187,19 @@
   border-top: 2px solid var(--gold);
 }
 
+@media (max-width: 1200px) {
+  .streetwear-page .hero-content h1 br + em,
+  .streetwear-page .intro-copy h2 br + span,
+  .streetwear-page .section-heading h2 br + span,
+  .streetwear-page .booking-intro h2 br + span {
+    white-space: normal;
+  }
+}
+
 @media (max-width: 700px) {
   .streetwear-page .hero-section {
-    min-height: 740px;
+    min-height: auto;
+    padding-bottom: 108px;
   }
 
   .streetwear-page .hero-content h1 {
@@ -209,4 +219,35 @@
   .streetwear-page .booking-intro h2 {
     font-size: clamp(3.25rem, 15vw, 7.4rem);
   }
+}
+
+.streetwear-page .hours-band strong,
+.streetwear-page .terms-body h3,
+.streetwear-page .barber-card__mono,
+.streetwear-page .service-card__duration,
+.streetwear-page .account-card h3,
+.streetwear-page .visit-card h3,
+.streetwear-page .login-modal__dialog h2 {
+  font-family: "Anton", "Bebas Neue", sans-serif;
+  font-weight: 400;
+}
+
+.streetwear-page .login-modal__dialog h2 span {
+  color: var(--gold);
+}
+
+.streetwear-page .button--google {
+  border: 2px solid var(--gold);
+  background: transparent;
+  color: var(--paper);
+}
+
+.streetwear-page .google-frame,
+.streetwear-page .login-status {
+  border-color: var(--gold);
+  background: #0e1011;
+}
+
+.streetwear-page .policy-points b {
+  color: var(--paper);
 }

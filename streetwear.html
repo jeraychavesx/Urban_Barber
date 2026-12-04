@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="UrbanBarber — barbería urbana abierta de lunes a domingo, de 10:30 a. m. a 8:30 p. m. Reserva con Alan Devia, Juan David Espinoza, Edward Martinez o Andres Higuera.">
+  <title>UrbanBarber — Streetwear cut</title>
+  <link rel="icon" type="image/png" href="assets/images/icons/urbanbarber-mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/streetwear.css">
+</head>
+<body class="streetwear-page">
+  <header class="site-header" id="siteHeader">
+    <nav class="nav-wrap" aria-label="Navegación principal">
+      <div class="nav-side nav-side--left"><a class="nav-link" href="#about">Nosotros</a><a class="nav-link" href="#barbers">Barberos</a><a class="nav-link" href="#services">Servicios</a></div>
+      <a class="brand-lockup" href="#home" aria-label="UrbanBarber, volver al inicio"><span class="brand-mark"><img src="assets/images/icons/urbanbarber-mark.png" alt=""><span class="brand-mark__scissor">✂</span></span><span class="brand-wordmark">Urban<span>Barber</span></span></a>
+      <div class="nav-side nav-side--right"><a class="nav-link" href="#gallery">Galería</a><a class="nav-link" href="#account">Cuenta</a><button class="nav-link nav-link--login" id="loginTrigger" type="button" aria-haspopup="dialog" aria-controls="loginModal">Iniciar sesión <span>↗</span></button><a class="nav-link nav-link--action" href="#booking">Reservar <span>↗</span></a></div>
+      <button class="menu-trigger" id="menuTrigger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileNavigation">☰</button>
+    </nav>
+    <div class="mobile-navigation" id="mobileNavigation"><a href="#about">Nosotros</a><a href="#barbers">Barberos</a><a href="#services">Servicios</a><a href="#gallery">Galería</a><a href="#reviews">Reseñas</a><a href="#account">Mi cuenta</a><button class="mobile-navigation__login" id="mobileLoginTrigger" type="button" aria-haspopup="dialog" aria-controls="loginModal">Iniciar sesión <span>↗</span></button><a class="mobile-navigation__cta" href="#booking">Agendar cita <span>↗</span></a></div>
+  </header>
+
+  <main>
+    <section id="home" class="hero-section">
+      <div class="hero-media" aria-hidden="true"></div><div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content page-container"><p class="eyebrow"><span class="eyebrow-line"></span>Barbería urbana · [Ciudad / Barrio]</p><p class="hero-kicker">The craft of the cut</p><h1>Tu estilo.<br><em>Nuestro arte.</em></h1><p class="hero-description">Cortes precisos, barba con carácter y una experiencia pensada para salir de la silla con otra actitud.</p><div class="hero-actions"><a class="button button--accent" href="#booking">Agendar cita <span>↗</span></a><a class="button button--ghost" href="#services">Explorar servicios <span>↓</span></a></div></div>
+      <div class="hero-footer page-container"><span><i class="scroll-dot"></i> Desplázate para descubrir</span><span id="heroHours">◷ Lun — Dom · 10:30 a. m. – 8:30 p. m.</span><span>⌖ [Dirección del local]</span></div>
+    </section>
+
+    <div class="hours-band" aria-label="Horario de atención">
+      <div class="page-container hours-band__inner">
+        <span>Abierto todos los días</span>
+        <strong data-shop-range>10:30 a. m. – 8:30 p. m.</strong>
+        <span data-shop-days>Lunes a domingo</span>
+      </div>
+    </div>
+
+    <section id="about" class="intro-section section-pad"><div class="page-container intro-grid"><div class="intro-copy"><p class="eyebrow eyebrow--dark">01 / La barbería</p><h2>Una silla.<br><span>Una identidad.</span></h2><p class="lead-copy">No se trata solo de cortar. Se trata de encontrar la forma que encaja contigo y de hacerla con precisión.</p><p class="body-copy">UrbanBarber nace para quienes entienden el grooming como parte de su lenguaje personal. Un espacio cercano, urbano y obsesionado con los detalles.</p><a class="text-link" href="#booking">Conoce nuestra forma de trabajar <span>↗</span></a></div><div class="intro-visual"><div class="image-frame image-frame--team"><img src="https://images.unsplash.com/photo-1521119989659-a83eee488004?auto=format&fit=crop&w=1200&q=85" alt="Equipo provisional de UrbanBarber"></div><div class="image-caption"><span>Est. 2026</span><span>Crafted in [Ciudad]</span></div><div class="stamp"><span>Urban</span><strong>UB</strong><span>Barber</span></div></div></div></section>
+
+    <section id="barbers" class="barbers-section section-pad"><div class="page-container"><div class="section-heading section-heading--split barbers-heading"><div><p class="eyebrow eyebrow--dark">02 / El equipo</p><h2>Detrás de<br><span>la silla.</span></h2></div><p class="heading-note heading-note--dark">Lunes a domingo, de 10:30 a. m. a 8:30 p. m. Cada barbero descansa un día. El de Alan Devia se asumió en domingo; los de Juan David, Edward y Andres siguen pendientes.</p></div>
+      <div class="barbers-grid" id="barbersGrid">
+        <article class="barber-card">
+          <div class="barber-card__media barber-card__media--mark"><span class="barber-card__mono" aria-hidden="true">AD</span><span class="barber-card__number">01</span><span class="barber-card__badge">Por confirmar</span><span class="barber-card__arrow" aria-hidden="true">↗</span></div>
+          <div class="barber-card__content">
+            <p class="barber-card__role">Barbero</p>
+            <h3>Alan Devia</h3>
+            <p class="barber-card__specialty">Lunes a sábado · 10:30 a. m. – 8:30 p. m.</p>
+            <ul class="barber-card__facts"><li><b>WhatsApp</b><a class="barber-card__phone" href="https://wa.me/573228337955?text=Hola%20Alan%20Devia%2C%20quiero%20agendar%20en%20UrbanBarber." target="_blank" rel="noopener noreferrer">322 833 7955</a></li><li><b>Descanso</b><span>Domingo, por confirmar</span></li></ul>
+            <p class="barber-card__rest">Se asumió que descansa todos los domingos. Si no es así, se confirma y se corrige.</p>
+            <a class="card-link card-link--dark" href="#booking" data-barber-id="1">Reservar con este barbero <span>↗</span></a>
+          </div>
+        </article>
+        <article class="barber-card">
+          <div class="barber-card__media barber-card__media--mark"><span class="barber-card__mono" aria-hidden="true">JD</span><span class="barber-card__number">02</span><span class="barber-card__badge">Por definir</span><span class="barber-card__arrow" aria-hidden="true">↗</span></div>
+          <div class="barber-card__content">
+            <p class="barber-card__role">Barbero</p>
+            <h3>Juan David Espinoza</h3>
+            <p class="barber-card__specialty">Lunes a domingo · 10:30 a. m. – 8:30 p. m.</p>
+            <ul class="barber-card__facts"><li><b>WhatsApp</b><a class="barber-card__phone" href="https://wa.me/573105052816?text=Hola%20Juan%20David%20Espinoza%2C%20quiero%20agendar%20en%20UrbanBarber." target="_blank" rel="noopener noreferrer">310 505 2816</a></li><li><b>Descanso</b><span>Día libre por definir</span></li></ul>
+            <p class="barber-card__rest">Aún no tiene un día libre fijo. Atiende de lunes a domingo hasta definirlo.</p>
+            <a class="card-link card-link--dark" href="#booking" data-barber-id="2">Reservar con este barbero <span>↗</span></a>
+          </div>
+        </article>
+        <article class="barber-card">
+          <div class="barber-card__media barber-card__media--mark"><span class="barber-card__mono" aria-hidden="true">EM</span><span class="barber-card__number">03</span><span class="barber-card__badge">Por definir</span><span class="barber-card__arrow" aria-hidden="true">↗</span></div>
+          <div class="barber-card__content">
+            <p class="barber-card__role">Barbero</p>
+            <h3>Edward Martinez</h3>
+            <p class="barber-card__specialty">Lunes a domingo · 10:30 a. m. – 8:30 p. m.</p>
+            <ul class="barber-card__facts"><li><b>WhatsApp</b><a class="barber-card__phone" href="https://wa.me/573234937322?text=Hola%20Edward%20Martinez%2C%20quiero%20agendar%20en%20UrbanBarber." target="_blank" rel="noopener noreferrer">323 493 7322</a></li><li><b>Descanso</b><span>Día libre por definir</span></li></ul>
+            <p class="barber-card__rest">Aún no tiene un día libre fijo. Atiende de lunes a domingo hasta definirlo.</p>
+            <a class="card-link card-link--dark" href="#booking" data-barber-id="3">Reservar con este barbero <span>↗</span></a>
+          </div>
+        </article>
+        <article class="barber-card">
+          <div class="barber-card__media barber-card__media--mark"><span class="barber-card__mono" aria-hidden="true">AH</span><span class="barber-card__number">04</span><span class="barber-card__badge">Por definir</span><span class="barber-card__arrow" aria-hidden="true">↗</span></div>
+          <div class="barber-card__content">
+            <p class="barber-card__role">Barbero</p>
+            <h3>Andres Higuera</h3>
+            <p class="barber-card__specialty">Lunes a domingo · 10:30 a. m. – 8:30 p. m.</p>
+            <ul class="barber-card__facts"><li><b>WhatsApp</b><a class="barber-card__phone" href="https://wa.me/573244791062?text=Hola%20Andres%20Higuera%2C%20quiero%20agendar%20en%20UrbanBarber." target="_blank" rel="noopener noreferrer">324 479 1062</a></li><li><b>Descanso</b><span>Día libre por definir</span></li></ul>
+            <p class="barber-card__rest">Aún no tiene un día libre fijo. Atiende de lunes a domingo hasta definirlo.</p>
+            <a class="card-link card-link--dark" href="#booking" data-barber-id="4">Reservar con este barbero <span>↗</span></a>
+          </div>
+        </article>
+      </div></div></section>
+
+    <section id="services" class="services-section section-pad section-dark"><div class="page-container"><div class="section-heading section-heading--split"><div><p class="eyebrow">03 / El catálogo</p><h2>Servicios<br><span>con carácter.</span></h2></div><p class="heading-note">Corte básico, 40 min. Con cejas, 50 min. Con barba, 55 min. El servicio completo, 65 min.</p></div><div class="services-grid" id="servicesGrid">
+        <article class="service-card"><div class="service-card__image"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=900&q=85" alt="Corte básico" loading="lazy"><span class="service-card__number">01</span><span class="service-card__duration">40 min</span><span class="service-card__price">$18.000</span></div><div class="service-card__content"><div class="service-card__meta"><span>Corte básico</span><span>◷ 40 min</span></div><h3>Corte básico</h3><p>Un corte preciso y personalizado para renovar tu estilo.</p><ul><li>✓ Asesoría de estilo</li><li>✓ Acabado personalizado</li><li>✓ Peinado final</li></ul><a class="card-link" href="#booking" data-service="corte">Agendar este servicio <span>↗</span></a></div></article>
+        <article class="service-card"><div class="service-card__image"><img src="https://images.unsplash.com/photo-1517832207067-4db24a2ae47c?auto=format&fit=crop&w=900&q=85" alt="Corte y cejas" loading="lazy"><span class="service-card__number">02</span><span class="service-card__duration">50 min</span><span class="service-card__price">$20.000</span></div><div class="service-card__content"><div class="service-card__meta"><span>Corte + cejas</span><span>◷ 50 min</span></div><h3>Corte y cejas</h3><p>Corte completo con definición de cejas para un acabado más limpio.</p><ul><li>✓ Corte personalizado</li><li>✓ Diseño de cejas</li><li>✓ Acabado final</li></ul><a class="card-link" href="#booking" data-service="corte-cejas">Agendar este servicio <span>↗</span></a></div></article>
+        <article class="service-card"><div class="service-card__image"><img src="https://images.unsplash.com/photo-1512690459411-b9245aed614b?auto=format&fit=crop&w=900&q=85" alt="Corte y barba" loading="lazy"><span class="service-card__number">03</span><span class="service-card__duration">55 min</span><span class="service-card__price">$25.000</span></div><div class="service-card__content"><div class="service-card__meta"><span>Corte + barba</span><span>◷ 55 min</span></div><h3>Corte y barba</h3><p>La combinación esencial para equilibrar corte, contornos y barba.</p><ul><li>✓ Corte personalizado</li><li>✓ Perfilado de barba</li><li>✓ Bálsamo final</li></ul><a class="card-link" href="#booking" data-service="corte-barba">Agendar este servicio <span>↗</span></a></div></article>
+        <article class="service-card"><div class="service-card__image"><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=900&q=85" alt="Paquete completo" loading="lazy"><span class="service-card__number">04</span><span class="service-card__duration">65 min</span><span class="service-card__price">$28.000</span></div><div class="service-card__content"><div class="service-card__meta"><span>Paquete completo</span><span>◷ 65 min</span></div><h3>Paquete completo</h3><p>Corte, barba y cejas. La experiencia completa de UrbanBarber.</p><ul><li>✓ Corte personalizado</li><li>✓ Perfilado de barba</li><li>✓ Diseño de cejas</li></ul><a class="card-link" href="#booking" data-service="paquete">Agendar este servicio <span>↗</span></a></div></article>
+      </div></div></section>
+
+    <section id="gallery" class="gallery-section section-pad"><div class="page-container"><div class="section-heading section-heading--gallery"><div><p class="eyebrow eyebrow--dark">04 / El resultado</p><h2>Galería de<br><span>estilos.</span></h2></div><div class="gallery-filters" id="galleryFilters" role="group" aria-label="Filtrar galería"></div></div><div class="gallery-grid" id="galleryGrid"></div></div></section>
+
+    <section id="reviews" class="reviews-section section-dark section-pad"><div class="page-container"><div class="section-heading section-heading--split reviews-heading"><div><p class="eyebrow">05 / La experiencia</p><h2>Tu opinión<br><span>tiene peso.</span></h2></div><div class="review-summary"><strong id="averageRating">—</strong><div><div class="review-stars" id="summaryStars" aria-label="Sin calificaciones"></div><span id="reviewCount">Aún no hay reseñas</span></div></div></div><div class="reviews-layout"><div class="review-form review-gate" id="reviewGate"><div class="form-header"><span>Reseñas reales</span><small>04.1</small></div><p class="review-gate__copy">Una reseña solo se publica después de una visita marcada como atendida, y solo la escribe quien reservó. No hay opiniones de muestra ni reseñas guardadas en este navegador.</p><a class="button button--accent button--full" href="#account">Ver mi historial <span>↗</span></a></div><div class="review-list" id="reviewList" aria-live="polite"></div></div></div></section>
+
+    <section id="booking" class="booking-section section-pad"><div class="page-container booking-panel"><div class="booking-intro"><p class="eyebrow eyebrow--dark">06 / Tu próxima visita</p><h2>Reserva tu<br><span>momento.</span></h2><p class="booking-lead">Elige servicio, barbero, fecha y hora. La reserva queda guardada en tu historial y se abre WhatsApp para que tú envíes el mensaje. La cita queda confirmada cuando el barbero responde.</p><button class="text-link text-link--tight" type="button" data-terms-open>Leer términos y condiciones <span>↗</span></button></div><form class="booking-form" id="bookingForm"><p class="booking-identity booking-span" id="bookingIdentity">Para reservar entra con tu cuenta. El nombre y el celular salen de tu perfil, no de este formulario.</p><label class="booking-span">Servicio<select id="bookingService" required><option value="corte">Corte básico · 40 min · $18.000</option><option value="corte-cejas">Corte y cejas · 50 min · $20.000</option><option value="corte-barba">Corte y barba · 55 min · $25.000</option><option value="paquete">Paquete completo · 65 min · $28.000</option></select></label><label class="booking-span">Barbero<select id="bookingBarber" required><option value="">Selecciona un barbero</option><option value="1">Alan Devia</option><option value="2">Juan David Espinoza</option><option value="3">Edward Martinez</option><option value="4">Andres Higuera</option></select></label><label>Fecha<input id="bookingDate" type="date" required></label><label>Hora<select id="bookingTime" required><option value="">Selecciona una hora</option></select></label><p class="booking-hint" id="bookingHint" aria-live="polite"></p><div class="terms-row booking-span"><label class="terms-check"><input id="bookingTerms" type="checkbox" required><span>Acepto los términos y condiciones.</span></label><button class="text-link text-link--inline" type="button" data-terms-open>Leer términos y condiciones <span>↗</span></button></div><button class="button button--accent button--full" type="submit">Continuar en WhatsApp <span>→</span></button><small class="booking-disclaimer">Horarios cada 15 minutos. La reserva se guarda antes de abrir WhatsApp. Los domingos, Alan Devia no aparece disponible: ese descanso está por confirmar.</small></form></div></section>
+
+    <section id="account" class="account-section section-pad section-dark">
+      <div class="page-container">
+        <div class="section-heading section-heading--split">
+          <div>
+            <p class="eyebrow">07 / Tu cuenta</p>
+            <h2>Historial y<br><span>agenda.</span></h2>
+          </div>
+          <p class="heading-note" id="accountLead">Entra para ver tus visitas. El historial vive en el servidor, no en este navegador.</p>
+        </div>
+        <div id="accountPanel" aria-live="polite"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="login-modal" id="loginModal" aria-hidden="true" hidden>
+    <div class="login-modal__backdrop" data-login-close></div>
+    <section class="login-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+      <button class="login-modal__close" id="loginClose" type="button" aria-label="Cerrar inicio de sesión">×</button>
+      <p class="eyebrow eyebrow--dark">Acceso UrbanBarber</p>
+      <h2 id="loginTitle">Tu cuenta,<br><span>tu historial.</span></h2>
+      <p class="login-modal__intro">Entra con tu correo y clave, o continúa con tu correo de Google.</p>
+      <p class="login-status" id="serverStatus" hidden>La base de datos no responde. Entra con tu correo de Google: la sesión queda en este navegador hasta que el servidor conecte.</p>
+      <div class="auth-switch" role="tablist" aria-label="Entrar o crear cuenta">
+        <button class="auth-switch__tab is-active" id="authTabLogin" type="button" role="tab" aria-selected="true">Entrar</button>
+        <button class="auth-switch__tab" id="authTabRegister" type="button" role="tab" aria-selected="false">Crear cuenta</button>
+      </div>
+      <form class="login-form" id="loginForm">
+        <label>Correo electrónico<input id="loginEmail" type="email" autocomplete="username" maxlength="254" placeholder="tu@correo.com" required></label>
+        <label>Contraseña<input id="loginPassword" type="password" autocomplete="current-password" minlength="12" maxlength="128" placeholder="Mínimo 12 caracteres" required></label>
+        <button class="button button--accent button--full" type="submit">Iniciar sesión <span>→</span></button>
+      </form>
+      <form class="login-form" id="registerForm" hidden>
+        <label>Tu nombre<input id="registerName" type="text" autocomplete="name" minlength="2" maxlength="70" placeholder="Tu nombre" required></label>
+        <label>Correo electrónico<input id="registerEmail" type="email" autocomplete="email" maxlength="254" placeholder="tu@correo.com" required></label>
+        <label>Celular<input id="registerPhone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="300 123 4567" required></label>
+        <label>Contraseña<input id="registerPassword" type="password" autocomplete="new-password" minlength="12" maxlength="128" placeholder="Mínimo 12 caracteres" required></label>
+        <button class="button button--accent button--full" type="submit">Crear cuenta <span>→</span></button>
+      </form>
+      <div class="login-divider" id="loginDivider">o</div>
+      <div class="google-frame" id="googleFrame" hidden>
+        <span>Correo de Google</span>
+        <div id="googleButtonSlot"></div>
+      </div>
+      <button class="button button--google button--full" id="googleLogin" type="button"><span class="google-mark" aria-hidden="true">G</span> Continuar con Google</button>
+      <form class="login-form" id="googleEmailForm" hidden>
+        <label>Correo de Google<input id="googleEmail" type="email" autocomplete="email" maxlength="254" placeholder="tu@gmail.com" required></label>
+        <button class="button button--accent button--full" type="submit">Entrar con este correo <span>→</span></button>
+        <p class="login-modal__note" id="googleEmailNote">Solo correos @gmail.com.</p>
+      </form>
+      <button class="text-link text-link--tight login-terms" type="button" data-terms-open>Términos y condiciones <span>↗</span></button>
+      <p class="login-modal__note" id="authNote">La clave no se guarda en el navegador. Si el servidor está activo, la sesión vive en una cookie que esta página no puede leer.</p>
+    </section>
+  </div>
+
+  <div class="login-modal" id="passwordModal" aria-hidden="true" hidden>
+    <div class="login-modal__backdrop" id="passwordBackdrop"></div>
+    <section class="login-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="passwordTitle">
+      <button class="login-modal__close" id="passwordClose" type="button" aria-label="Cerrar cambio de clave" hidden>×</button>
+      <p class="eyebrow eyebrow--dark">Clave de acceso</p>
+      <h2 id="passwordTitle">Cambia tu<br><span>clave.</span></h2>
+      <p class="login-modal__intro" id="passwordIntro">Antes de continuar debes reemplazar la clave temporal. No se vuelve a mostrar.</p>
+      <form class="login-form" id="passwordForm">
+        <label>Clave actual<input id="currentPassword" type="password" autocomplete="current-password" maxlength="128" required></label>
+        <label>Nueva clave<input id="newPassword" type="password" autocomplete="new-password" minlength="12" maxlength="128" placeholder="Mínimo 12 caracteres" required></label>
+        <label>Repite la nueva clave<input id="confirmPassword" type="password" autocomplete="new-password" minlength="12" maxlength="128" required></label>
+        <button class="button button--accent button--full" type="submit">Guardar clave <span>→</span></button>
+      </form>
+      <button class="text-link text-link--tight" id="passwordLogout" type="button">Salir</button>
+    </section>
+  </div>
+
+   <footer class="site-footer"><div class="page-container footer-grid"><div class="footer-brand"><a class="brand-lockup brand-lockup--footer" href="#home"><span class="brand-mark"><img src="assets/images/icons/urbanbarber-mark.png" alt=""><span class="brand-mark__scissor">✂</span></span><span class="brand-wordmark">Urban<span>Barber</span></span></a><p>Precisión, estilo y carácter<br>desde la primera silla.</p></div><div class="footer-column"><span class="footer-label">Encuéntranos</span><address><span>⌖ [Dirección del local]</span><a href="#barbers">☎ WhatsApp de cada barbero</a><span>✉ [Correo oficial]</span></address></div><div class="footer-column"><span class="footer-label">Horarios</span><div class="footer-schedule" id="footerSchedule"><span><b>Lunes a domingo</b>10:30 a. m. – 8:30 p. m.</span><span><b>Descanso</b>1 día por barbero</span><span><b>Alan Devia</b>Domingo, por confirmar</span></div></div><div class="footer-column"><span class="footer-label">Sigue el corte</span><a class="social-link" href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram <span>↗</span></a><a class="social-link" href="#booking">Reservar por WhatsApp <span>↗</span></a><button class="social-link" type="button" data-terms-open>Términos <span>↗</span></button></div></div><div class="page-container footer-bottom"><span>© 2026 UrbanBarber</span><button class="footer-legal" type="button" data-terms-open>Términos y condiciones</button><span>Diseñado para el oficio.</span><a href="#home">Volver arriba ↑</a></div></footer>
+  <div class="login-modal" id="termsModal" aria-hidden="true" hidden>
+    <div class="login-modal__backdrop" data-terms-close></div>
+    <section class="login-modal__dialog terms-dialog" role="dialog" aria-modal="true" aria-labelledby="termsTitle" tabindex="-1">
+      <button class="login-modal__close" id="termsClose" type="button" aria-label="Cerrar términos">×</button>
+      <p class="eyebrow eyebrow--dark">Reservas UrbanBarber</p>
+      <h2 id="termsTitle">Términos y<br><span>condiciones</span></h2>
+      <p class="login-modal__intro">Aplican a cada reserva. La cita queda confirmada cuando el barbero responde por WhatsApp.</p>
+      <div class="terms-body" id="termsBody">
+        <p class="terms-pending">Pendiente de definir: el porcentaje del adelanto y el valor de la remuneración. No se cobra el adelanto hasta publicarlos aquí.</p>
+        <h3>Horario de atención</h3>
+        <p>UrbanBarber atiende de lunes a domingo, de 10:30 a. m. a 8:30 p. m. Los horarios de inicio van cada 15 minutos y el servicio debe terminar a las 8:30 p. m. o antes.</p>
+        <h3>Duración y valor</h3>
+        <p>El valor y la duración quedan guardados al reservar, aunque después cambie el catálogo.</p>
+        <ul>
+          <li>Corte básico: 40 minutos. $18.000.</li>
+          <li>Corte y cejas: 50 minutos. $20.000.</li>
+          <li>Corte y barba: 55 minutos. $25.000.</li>
+          <li>Paquete completo: 65 minutos. $28.000.</li>
+        </ul>
+        <h3>Descanso de los barberos</h3>
+        <p>Cada barbero descansa un día a la semana. El descanso de Alan Devia se asumió en domingo y esos días no se puede reservar con él hasta confirmarlo. Juan David Espinoza, Edward Martinez y Andres Higuera todavía no tienen un día libre fijo.</p>
+        <h3>Adelanto para reservar</h3>
+        <p>Para reservar se debe dar un adelanto de un porcentaje del valor del servicio. Ese porcentaje todavía no está definido. Se publicará en esta página y se informará antes de cobrarlo. Hasta ese momento, esta página no cobra.</p>
+        <h3>Si no llegas</h3>
+        <p>Si no llegas a la cita, el adelanto no se devuelve. Esta condición protege el horario y el tiempo del barbero.</p>
+        <h3>Si llegas a tiempo</h3>
+        <p>Si llegas a la hora acordada, solo pagas el valor restante del servicio.</p>
+        <h3>Si el barbero incumple</h3>
+        <p>Si el barbero no cumple la cita, se te dará una remuneración. El valor de esa remuneración se definirá más adelante y se informará junto con el porcentaje del adelanto. Si el adelanto ya se hubiera pagado, se devuelve.</p>
+        <h3>Reserva y WhatsApp</h3>
+        <p>La cita se guarda en tu historial como pendiente. Después se abre WhatsApp y tú envías el mensaje. La cita queda confirmada cuando el barbero la confirma. Puedes cancelar solo tu propia visita futura.</p>
+        <h3>Barberos</h3>
+        <p>La reserva se dirige al WhatsApp del barbero que elijas.</p>
+        <ul>
+          <li>Alan Devia — +57 322 833 7955. Descanso: domingo, por confirmar.</li>
+          <li>Juan David Espinoza — +57 310 505 2816. Descanso: día libre por definir.</li>
+          <li>Edward Martinez — +57 323 493 7322. Descanso: día libre por definir.</li>
+          <li>Andres Higuera — +57 324 479 1062. Descanso: día libre por definir.</li>
+        </ul>
+        <h3>Datos de la cuenta</h3>
+        <p>Para reservar se usan el nombre y el celular de tu cuenta. Esta página no procesa el pago. Una reseña solo puede publicarla el cliente de una visita ya atendida.</p>
+        <p class="terms-updated">Vigentes desde el 23 de septiembre de 2026.</p>
+      </div>
+      <button class="button button--accent button--full terms-close-action" id="termsDone" type="button">Entendido</button>
+    </section>
+  </div>
+
+  <script src="js/reviews.js"></script>
+</body>
+</html>
